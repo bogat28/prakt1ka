@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroidQuest</string>
+
+    <!-- Questions -->
+    <string name="question_text">Android OS is based on Linux kernel</string>
+    <string name="question_2">Android is developed by Microsoft</string>
+    <string name="question_3">First version of Android was released in 2008</string>
+    <string name="question_4">Android apps are written in Java/Kotlin</string>
+    <string name="question_5">Android uses FAT32 file system</string>
+
+    <!-- Buttons -->
+    <string name="true_button">Yes</string>
+    <string name="false_button">No</string>
+
+    <!-- Toasts -->
+    <string name="correct_toast">Correct!</string>
+    <string name="incorrect_toast">Incorrect!</string>
+
+    <!-- Descriptions for ImageButton (accessibility) -->
+    <string name="prev_button_description">Previous question</string>
+    <string name="next_button_description">Next question</string>
+</resources>
